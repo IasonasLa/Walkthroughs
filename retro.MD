@@ -1,23 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Retro - Walkthrough</title>
-<style>
-:root{--text:#24292f;--muted:#57606a;--border:#d0d7de;--code:#f6f8fa;--link:#0969da}
-*{box-sizing:border-box}
-body{max-width:960px;margin:0 auto;padding:40px 24px 64px;color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-h1{font-size:2em;padding-bottom:.3em;border-bottom:1px solid var(--border)}
-h3{font-size:1.35em;margin-top:2em;padding-bottom:.3em;border-bottom:1px solid var(--border)}
-h4{margin-top:1.5em}
-pre{overflow-x:auto;padding:16px;border:1px solid var(--border);border-radius:6px;background:var(--code);line-height:1.45}
-code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em}
-a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-.note{color:var(--muted)}
-@media(max-width:600px){body{padding:24px 16px}}
-</style>
-</head>
 <body>
 <h1>Retro</h1>
 
