@@ -1,59 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pelican - Walkthrough</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --text: #24292f;
-      --muted: #57606a;
-      --border: #d0d7de;
-      --surface: #f6f8fa;
-      --link: #0969da;
-      --code: #eff1f3;
-    }
-    * { box-sizing: border-box; }
-    body {
-      max-width: 980px;
-      margin: 40px auto;
-      padding: 0 28px 60px;
-      color: var(--text);
-      background: #fff;
-      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    }
-    h1 { font-size: 2.2rem; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.55rem; margin-top: 38px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-    h3 { font-size: 1.15rem; margin-top: 26px; }
-    p { margin: 14px 0; }
-    a { color: var(--link); }
-    pre {
-      overflow-x: auto;
-      padding: 16px;
-      border-radius: 6px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      line-height: 1.5;
-      font-size: 0.9rem;
-    }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-      font-size: 0.9em;
-    }
-    p code, li code { background: var(--code); padding: 0.15em 0.35em; border-radius: 4px; }
-    ul { padding-left: 25px; }
-    .note { color: var(--muted); font-size: 0.94rem; }
-    .placeholder {
-      margin: 18px 0;
-      padding: 18px;
-      border: 1px dashed var(--border);
-      border-radius: 6px;
-      color: var(--muted);
-      text-align: center;
-    }
-  </style>
-</head>
 <body>
   <main>
     <h1>Pelican</h1>
